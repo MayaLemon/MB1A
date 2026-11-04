@@ -1,0 +1,31 @@
+---
+title: "prac1_exercises"
+author: "Maya Wijayasiri"
+date: "2026-11-04"
+output: html_document
+---
+```{r}
+sqrt(9)
+round(3.14159, digits = 2)
+print(seq(1, 10, 2))
+print(rep(5, 7))
+print(rep(x = 5, times = 7))
+x <- "grapefruit juice"
+print(class(x))
+y <- 24102005
+print(class(y))
+z <- TRUE
+print(class(z))
+```
+
+```{r}
+# Using variables of different types
+cell_ID_1 <- "CX1"
+cell_ID_2 <- "CX2"
+treated_CX1 <- TRUE
+treated_CX2 <- FALSE
+num_cells_before_CX1 <- 5415
+num_cells_before_CX2 <- 8123
+num_cells_after_CX1 <- 1432
+num_cells_after_CX2 <- 7543
+```
