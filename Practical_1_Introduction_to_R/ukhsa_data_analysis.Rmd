@@ -1,0 +1,49 @@
+---
+title: "Practical_1_Introduction_to_R/ukhsa_data_analysis"
+author: "Maya Wijayasiri"
+date: "2026-11-18"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r}
+library(tidyverse)
+library(gt)
+```
+
+```{r}
+rhinovirus <- read_csv("~/MB1A/Practical_1_Introduction_to_R/data/ukhsa-chart-download-rhinovirus.csv")
+
+gt(head(rhinovirus))
+```
+```{r}
+weather <- read_csv("~/MB1A/Practical_1_Introduction_to_R/data/weather_data.csv")
+
+ggplot(weather, aes(
+  x = observation_time,
+  y = temperature_c
+  ))  +
+  geom_line(colour = "red") +
+  xlab("Date") +
+  ylab("Temp (C)") +
+  ggtitle("Temperature by Date")
+
+
+```
+```{r}
+ggplot(rhinovirus, aes(
+  x = date,
+  y = metric_value
+  ))  +
+  geom_line(colour = "pink") +
+  xlab("Date") +
+  ylab("percentage") +
+  ggtitle("Percentage of positive PCR test results for rhinovirus")
+```
+```{r}
+#rmarkdown::render("ukhsa_data_analysis.Rmd")
+```
+
